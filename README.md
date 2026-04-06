@@ -1,6 +1,3 @@
-Got you — here’s a **clean, natural, human-written README** (no AI-sounding fluff, simple and real). You can copy-paste this directly into your GitHub.
-
----
 
 # SchedWise
 
