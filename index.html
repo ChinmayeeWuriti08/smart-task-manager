@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>⚡ Smart</h2>
+    <button onclick="showSection('dashboard')">Dashboard</button>
+    <button onclick="showSection('add')">Add Event</button>
+    <button onclick="showSection('calendar')">Calendar</button>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <!-- Add Event -->
+    <div id="add" class="section">
+      <h2>Add Event</h2>
+      <input type="text" id="title" placeholder="Event Name">
+      <input type="date" id="date">
+      <select id="type">
+        <option>Hackathon</option>
+        <option>Contest</option>
+        <option>Exam</option>
+        <option>Personal</option>
+      </select>
+      <button onclick="addEvent()">Add</button>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" class="section active">
+
+      <div class="kanban">
+        <div class="column">
+          <h3>📅 Upcoming</h3>  
+          <div id="events"></div>
+        </div>
+
+        <div class="column">
+          <h3>💡 Suggestions</h3>
+          <div id="suggestions"></div>
+        </div>
+
+        <div class="column">
+          <h3>⚠️ Alerts</h3>
+          <div id="alerts"></div>
+        </div>
+      </div>
+
+      <h3>📊 Your Month</h3>
+      <div id="monthSuggestions"></div>
+      <div id="month"></div>
+
+    </div>
+    <div id="calendar" class="section">
+        <h2>📅 Monthly Calendar</h2>
+        <div id="calendarGrid"></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
